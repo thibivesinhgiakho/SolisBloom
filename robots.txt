@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sau khi mua tên miền, thay dòng dưới bằng tên miền thật của bạn:
+# Sitemap: https://solisbloom.com/sitemap.xml
